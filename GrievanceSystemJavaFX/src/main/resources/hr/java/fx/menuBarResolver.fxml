@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+
+<MenuBar fx:id="menuBar" prefHeight="25.0" prefWidth="900.0" xmlns:fx="http://javafx.com/fxml/1"
+         xmlns="http://javafx.com/javafx/17"
+        fx:controller="hr.java.fx.controller.admin.WelcomeResolverController">
+  <menus>
+    <Menu mnemonicParsing="false" text="Login">
+      <items>
+        <MenuItem fx:id="login" mnemonicParsing="false" text="Login" />
+      </items>
+    </Menu>
+    <Menu mnemonicParsing="false" text="Category">
+      <items>
+        <MenuItem fx:id="category" mnemonicParsing="false" text="Search and add" />
+      </items>
+    </Menu>
+    <Menu mnemonicParsing="false" text="Department">
+      <items>
+        <MenuItem fx:id="department" mnemonicParsing="false" text="Search and add" />
+      </items>
+    </Menu>
+      <Menu mnemonicParsing="false" text="Employee">
+        <items>
+          <MenuItem fx:id="employeeSearch" mnemonicParsing="false" text="Search" />
+            <MenuItem fx:id="employeeAdd" mnemonicParsing="false" text="Add" />
+        </items>
+      </Menu>
+      <Menu mnemonicParsing="false" text="Resolver">
+        <items>
+          <MenuItem fx:id="resolverSearch" mnemonicParsing="false" text="Search" />
+        </items>
+      </Menu>
+      <Menu mnemonicParsing="false" text="Grievance">
+        <items>
+          <MenuItem fx:id="grievanceSearch" mnemonicParsing="false" text="Search" />
+            <MenuItem fx:id="grievanceAdd" mnemonicParsing="false" text="Add" />
+        </items>
+      </Menu>
+      <Menu mnemonicParsing="false" text="Company">
+        <items>
+          <MenuItem fx:id="companySearch" mnemonicParsing="false" text="Search" />
+            <MenuItem fx:id="companyAdd" mnemonicParsing="false" text="Add" />
+        </items>
+      </Menu>
+  </menus>
+</MenuBar>

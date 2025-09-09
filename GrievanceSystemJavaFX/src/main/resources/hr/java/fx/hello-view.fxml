@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="600.0" prefWidth="900.0" spacing="20.0" styleClass="vbox" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="hr.java.fx.controller.IntroductionController">
+   <children>
+      <GridPane layoutY="3.0" prefHeight="589.0" prefWidth="884.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="559.0" minWidth="10.0" prefWidth="450.0" />
+          <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="450.0" minWidth="10.0" prefWidth="450.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints maxHeight="187.4" minHeight="10.0" prefHeight="113.5999755859375" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="187.4" minHeight="10.0" prefHeight="132.79997863769532" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="203.80003967285154" minHeight="10.0" prefHeight="103.20002136230471" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="203.80003967285154" minHeight="10.0" prefHeight="130.59998779296876" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="140.79996337890623" minHeight="10.0" prefHeight="108.79999999999995" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <MenuBar fx:id="menuBar" prefHeight="25.0" prefWidth="900.0" GridPane.columnSpan="2" GridPane.valignment="TOP">
+              <menus>
+                <Menu fx:id="loginMenu" mnemonicParsing="false" styleClass="menu" text="Login">
+                  <items>
+                    <MenuItem fx:id="loginMenuItem" mnemonicParsing="false" text="Login" />
+                  </items>
+                </Menu>
+              </menus>
+            </MenuBar>
+            <Label styleClass="label" text="Welcome!" GridPane.columnSpan="2" GridPane.halignment="CENTER" GridPane.valignment="BOTTOM">
+               <font>
+                  <Font name="Arvo" size="18.0" />
+               </font>
+            </Label>
+            <Label text="Complainix" GridPane.columnSpan="2" GridPane.halignment="CENTER" GridPane.rowIndex="1">
+               <font>
+                  <Font name="Arvo" size="30.0" />
+               </font>
+            </Label>
+            <Label text="Grievance System Application" GridPane.columnSpan="2" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="BOTTOM">
+               <font>
+                  <Font name="Arvo" size="14.0" />
+               </font>
+               <GridPane.margin>
+                  <Insets bottom="10.0" />
+               </GridPane.margin>
+            </Label>
+             <StackPane fx:id="welcomeStackPane" prefHeight="116.0" prefWidth="901.0" GridPane.columnSpan="2" GridPane.rowIndex="3" GridPane.valignment="BOTTOM">
+               <children>
+                    <ImageView fx:id="imageView" fitHeight="200.0" fitWidth="320.0" pickOnBounds="true" preserveRatio="true">
+                        <Image url="@../../../images/welcome.png" />
+                    </ImageView>
+               </children></StackPane>
+         </children>
+      </GridPane>
+   </children>
+</VBox>

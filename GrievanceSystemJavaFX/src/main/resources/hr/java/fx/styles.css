@@ -1,0 +1,47 @@
+.vbox {
+    -fx-background-color: #021224;
+}
+
+.vbox2 {
+    -fx-background-color: #98c4f1;
+}
+
+.menu-bar {
+    -fx-background-color: #98c4f1;
+    -fx-text-fill: #021224;
+}
+
+ .label {
+     -fx-text-fill: #084784;
+}
+
+.button {
+    -fx-background-color: #084784;
+    -fx-text-fill: #021224;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 12px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-border-color: #021224;
+    -fx-border-width: 2px;
+}
+
+.button:hover {
+    -fx-background-color: #2e80d1;
+    -fx-text-fill: white;
+}
+
+.button:pressed {
+    -fx-background-color: #021224;
+    -fx-text-fill: white;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #98c4f1;
+}
+
+.table-row-cell:even {
+    -fx-background-color: #2e80d1;
+}
+

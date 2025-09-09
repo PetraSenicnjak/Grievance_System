@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/src/main/java/hr/java/fx/repository/AddressRepository.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/hr/java/fx/repository/CategoryRepository.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/hr/java/fx/repository/CompanyRepository.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/hr/java/fx/repository/DepartmentRepository.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/hr/java/fx/repository/EmployeeRepository.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/hr/java/fx/repository/GrievanceRepository.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/src/main/java/hr/java/fx/repository/ResolverRepository.java" dialect="GenericSQL" />
+    <file url="file://$USER_HOME$/H2" dialect="H2" />
+  </component>
+</project>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+
+<MenuBar fx:id="menuBar" prefHeight="25.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/17"
+         xmlns:fx="http://javafx.com/fxml/1" fx:controller="hr.java.fx.controller.user.WelcomeEmployeeController">
+  <menus>
+    <Menu  mnemonicParsing="false" text="Login">
+      <items>
+        <MenuItem fx:id="loginMenuItem" mnemonicParsing="false" text="Login" />
+      </items>
+    </Menu>
+    <Menu  mnemonicParsing="false" text="Grievance">
+      <items>
+        <MenuItem fx:id="grievanceMenuItem" mnemonicParsing="false" text="Search grievance" />
+        <MenuItem fx:id="grievanceAddMenuItem" mnemonicParsing="false" text="Add grievance" />
+      </items>
+    </Menu>
+    <Menu  mnemonicParsing="false" text="Employee">
+      <items>
+        <MenuItem fx:id="employeeMenuItem" mnemonicParsing="false" text="Search Employee" />
+      </items>
+    </Menu>
+      <Menu  mnemonicParsing="false" text="Company">
+        <items>
+          <MenuItem fx:id="companyMenuItem" mnemonicParsing="false" text="Search company" />
+        </items>
+      </Menu>
+  </menus>
+</MenuBar>

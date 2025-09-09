@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="900.0" styleClass="vbox" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="hr.java.fx.controller.user.GrievanceSearchController">
+    <fx:include source="menuBarEmployee.fxml" />
+    <GridPane prefHeight="671.0" prefWidth="900.0">
+      <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+      </columnConstraints>
+      <rowConstraints>
+          <RowConstraints maxHeight="93.0" minHeight="0.0" prefHeight="34.0" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="196.0" minHeight="10.0" prefHeight="87.0" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="234.0" minHeight="10.0" prefHeight="92.0" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="235.0" minHeight="0.0" prefHeight="95.0" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="235.0" minHeight="10.0" prefHeight="55.0" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="240.0" minHeight="10.0" prefHeight="240.0" vgrow="SOMETIMES" />
+      </rowConstraints>
+        <children>
+          <TableView fx:id="grievanceTableView" prefHeight="200.0" prefWidth="200.0" stylesheets="@styles.css" GridPane.columnSpan="2" GridPane.halignment="CENTER" GridPane.rowIndex="5">
+              <columns>
+                  <TableColumn fx:id="grievanceIdColumn" prefWidth="38.0" text="Id" />
+                  <TableColumn fx:id="grievanceEmployeeColumn" prefWidth="158.0" text="Employee" />
+                  <TableColumn fx:id="grievanceCategoryColumn" prefWidth="120.0" text="Category" />
+                  <TableColumn fx:id="grievanceCreatedDateColumn" prefWidth="137.0" text="Created Date" />
+                  <TableColumn fx:id="grievanceResolvedDateColumn" prefWidth="117.0" text="Resolved Date" />
+                  <TableColumn fx:id="grievanceDescriptionColumn" prefWidth="188.0" text="Description" />
+                  <TableColumn fx:id="grievanceStatusColumn" prefWidth="141.0" text="Status" />
+              </columns>
+          </TableView>
+          <Label text="Greviance Search" GridPane.columnSpan="2" GridPane.halignment="CENTER" GridPane.rowIndex="1">
+              <font>
+                  <Font name="Arvo" size="30.0" />
+              </font>
+          </Label>
+          <Label text="Employee:" GridPane.halignment="CENTER" GridPane.rowIndex="2">
+              <font>
+                  <Font name="Arvo" size="14.0" />
+              </font>
+          </Label>
+          <Label text="Created date:" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="2">
+              <font>
+                  <Font name="Arvo" size="14.0" />
+              </font>
+          </Label>
+          <Label text="Category:" GridPane.halignment="CENTER" GridPane.rowIndex="3">
+              <font>
+                  <Font name="Arvo" size="14.0" />
+              </font>
+          </Label>
+          <Label text="Resolved date:" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="3">
+              <font>
+                  <Font name="Arvo" size="14.0" />
+              </font>
+          </Label>
+          <ComboBox fx:id="employeeComboBox" prefWidth="150.0" GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="BOTTOM" />
+          <DatePicker fx:id="createdDatePicker" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="BOTTOM" />
+          <DatePicker fx:id="resolvedDatePicker" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="3" GridPane.valignment="BOTTOM" />
+          <Button mnemonicParsing="false" onAction="#filterGrievances" text="Filter" GridPane.columnSpan="2" GridPane.halignment="CENTER" GridPane.rowIndex="4" />
+          <ComboBox fx:id="categoryComboBox" prefWidth="150.0" GridPane.halignment="CENTER" GridPane.rowIndex="3" GridPane.valignment="BOTTOM" />
+        </children>
+    </GridPane>
+</VBox>
